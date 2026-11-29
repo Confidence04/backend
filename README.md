@@ -322,5 +322,5 @@ MIT © Zenith Protocol Contributors
 
 ## Handsoff notes
 
-<!-- handsoff-issue-431 -->
-- #431: Settlement saga treats a missing position row as a successful step
+<!-- handsoff-issue-421 -->
+- #421: Database migration runner exits without saying which migration failed

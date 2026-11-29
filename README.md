@@ -322,8 +322,5 @@ MIT © Zenith Protocol Contributors
 
 ## Handsoff notes
 
-<!-- handsoff-issue-373 -->
-- #373: `docs/INDEX_AUDIT.md` references files that have since moved
-
-<!-- handsoff-issue-379 -->
-- #379: Settlement statement generation issues one query per position
+<!-- handsoff-issue-421 -->
+- #421: Database migration runner exits without saying which migration failed
